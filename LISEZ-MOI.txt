@@ -1,0 +1,46 @@
+CHATGPT CLEANER MANAGER 1.11.0 — FIREFOX
+
+1. Open about:debugging#/runtime/this-firefox in Firefox 128 or newer.
+2. Click Load Temporary Add-on and choose manifest.json from this folder.
+3. Open https://chatgpt.com and click ChatGPT Cleaner Manager in the toolbar.
+4. Choose the Conversations or Library tab directly in the Firefox toolbar popup.
+   English is the default.
+   The language menu in the toolbar popup saves your choice locally.
+   The other tabs are unavailable during analysis or deletion.
+   Trash analyzes files by the date they were moved there and restores checked
+   files after confirmation. Delete forever uses the checked results directly
+   after confirmation and an account check.
+   Analysis continues when the popup closes. Reopen it on the same ChatGPT tab
+   to see progress or results. Keep the popup open during deletion.
+5. Choose Before this date, On this date, or Between two dates, then select Analyze.
+   Both ends of a date range are included as full days in your local time zone.
+   Review the results or choose Download list to save a browser-ready table grouped by date.
+   Changes require a new analysis.
+6. Select Delete, review the confirmation, and choose Yes, delete or Cancel.
+
+Temporary add-ons are removed when Firefox restarts. Permanent installation requires
+a Mozilla-signed package. The cleaner uses private ChatGPT endpoints that may change.
+
+Conversations: only sidebar chats identified by ID are considered. The default
+cutoff is seven days ago at local midnight. All eligible conversations are
+checked after analysis. Uncheck individual conversations or use the checkbox
+at the top of the list to select or clear all. Delete uses the checked rows.
+The date filter uses the last activity. The cleaner checks the selection again
+before sending sequential delete requests with a default pause of 0.5 seconds.
+Conversation deletion is permanent.
+
+Library: Files and Images are both selected by default. Changing either option
+requires a new analysis. With only one option selected, items whose type cannot
+be determined are excluded. Types are determined from available MIME metadata
+or recognized filename extensions.
+
+The cleaner sends
+requests in batches of up to 100 to move them to Recently deleted. Stop lets the
+current batch finish. On failure, confirmed deletions are reported separately
+from the requests that finished. Run Analyze again to see the updated selection.
+
+The extension sends requests only to ChatGPT and stores the language preference locally.
+
+ZIP downloads continue in the background while the ChatGPT tab stays open.
+Reopen the cleaner on that tab to view progress or approve a partial archive.
+The theme selector saves the chosen color locally.

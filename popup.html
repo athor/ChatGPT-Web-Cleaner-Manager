@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Cleaner Manager</title>
+  <link rel="stylesheet" href="popup.css?rev=1.20.5">
+  <script src="strings.js?rev=let-it-scroll" defer></script>
+  <script src="scripts/panel.js?rev=result-search-reset" defer></script>
+  <script src="scripts/conversations-v4-rapide.js?rev=1.20.10" defer></script>
+  <script src="scripts/library-zip.js" defer></script>
+  <script src="scripts/bibliotheque-lots.js?rev=1.20.6" defer></script>
+  <script src="popup.js?rev=chat-sidebar-refresh" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="brand" src="icons/cleaner-96.png" alt="" width="34" height="34">
+      <h1>ChatGPT Cleaner Manager</h1>
+      <div class="header-controls">
+        <details id="theme"><summary><span class="sr-only" data-i18n="themeLabel">Theme:</span><span id="active-swatch" class="swatch" data-color="green" aria-hidden="true"></span> <span aria-hidden="true">▾</span></summary><div class="theme-palette"><button type="button" data-color="green" data-label="themeGreen" aria-label="Green"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="white" data-label="themeWhite" aria-label="White"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="lightgray" data-label="themeLightgray" aria-label="Light gray"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="yellow" data-label="themeYellow" aria-label="Yellow"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="orange" data-label="themeOrange" aria-label="Orange"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="pink" data-label="themePink" aria-label="Pink"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="red" data-label="themeRed" aria-label="Red"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="brown" data-label="themeBrown" aria-label="Brown"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="purple" data-label="themePurple" aria-label="Purple"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="lightblue" data-label="themeLightblue" aria-label="Light blue"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="darkblue" data-label="themeDarkblue" aria-label="Dark blue"><span class="swatch" aria-hidden="true"></span></button><button type="button" data-color="darkgray" data-label="themeDarkgray" aria-label="Dark gray"><span class="swatch" aria-hidden="true"></span></button></div></details>
+        <details id="languages">
+          <summary><span id="flag" class="flag" aria-hidden="true"></span><span id="language-name">English</span><span aria-hidden="true">▾</span><span class="sr-only" data-i18n="language">Language</span></summary>
+          <div id="language-options"></div>
+        </details>
+        <a class="kofi-button" href="https://ko-fi.com/T0J72545CL" target="_blank" rel="noopener noreferrer">
+          <img src="icons/kofi-cup.png" width="22" height="15" alt="">
+          <span data-i18n="support">Ko-fi Support</span>
+        </a>
+      </div>
+    </header>
+    <div id="cleaner"></div>
+    <p id="status" role="status"></p>
+    <footer class="main-footer"><button id="close-cleaner" type="button" aria-label="Close"><svg class="utility-icon" aria-hidden="true" viewBox="0 0 300.000000 300.000000"> <g transform="translate(0.000000,300.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"> <path d="M1427 2850 l-34 -29 -6 -423 c-3 -233 -2 -465 1 -515 6 -82 10 -96 33 -119 52 -52 154 -34 179 32 6 15 10 223 10 521 l0 495 -34 34 c-46 46 -100 47 -149 4z"/> <path d="M1080 2336 c-272 -114 -476 -298 -603 -543 -179 -347 -168 -778 30 -1107 212 -353 585 -566 990 -566 65 0 146 5 180 10 384 63 725 323 873 668 256 596 8 1241 -584 1517 -52 25 -100 45 -106 45 -6 0 -10 -45 -10 -118 l0 -119 42 -19 c118 -53 277 -189 364 -311 55 -75 106 -185 136 -289 20 -68 23 -101 22 -239 0 -144 -3 -169 -27 -248 -52 -171 -125 -285 -264 -417 -280 -266 -670 -324 -1029 -154 -191 90 -367 281 -448 485 -48 124 -60 193 -60 349 1 127 4 156 27 231 53 173 106 266 226 392 87 92 149 139 246 188 l70 36 1 84 c2 90 -4 149 -15 149 -3 -1 -31 -11 -61 -24z"/> </g> </svg></button></footer>
+  </main>
+</body>
+</html>
