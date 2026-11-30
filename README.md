@@ -4,7 +4,7 @@ Firefox extension for managing chats, files, and images in [ChatGPT](https://cha
 
 ## Features
 
-- **Files / img Cleaner** — filter library files and images, download selected items in a ZIP archive, and move selected items to the trash.
+- **Files / img Cleaner** — filter library files and images, bulk download at once all selected items in a ZIP archive, list or delete: move selected items to the trash
 - **Trash Cleaner** — restore or permanently delete selected files and images from the trash.
 - **Chat Cleaner** — analyze and delete selected sidebar chats, with automatic scrolling to load chats.
 - Date filters for chats and files before a date, on a specific day, or within a date range, with name search and sortable results.
@@ -15,9 +15,10 @@ Firefox extension for managing chats, files, and images in [ChatGPT](https://cha
 
 Current version **1.20.10**, for Firefox 128 or later.
 
+Till the addon gets approved by mozilla you can test it  with a temp install
 To install temporarily from source, download and extract this repository, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `manifest.json`.
 
-The temporary installation lasts until Firefox restarts. Permanent installation requires a Mozilla-signed package.
+The temporary installation lasts until Firefox restarts. Permanent installation requires a Mozilla-signed package to come
 
 ## Usage
 
