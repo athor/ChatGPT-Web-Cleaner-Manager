@@ -24,6 +24,10 @@
 <a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/2.jpg" data-index="3"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/2.jpg" alt="Liste des fichiers exportée en HTML" loading="lazy" width="3840" height="1913"><span>Liste des fichiers exportée en HTML</span></a>
 <a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/3.jpg" data-index="4"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/3.jpg" alt="Corbeille Cleaner — restauration et suppression" loading="lazy" width="1650" height="632"><span>Corbeille Cleaner — restauration et suppression</span></a>
 <a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/4.jpg" data-index="5"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/4.jpg" alt="Chat Cleaner — sélection des chats" loading="lazy" width="1650" height="1026"><span>Chat Cleaner — sélection des chats</span></a>
+<a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/5.jpg" data-index="6"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/5.jpg" alt="Chat Cleaner — white theme" loading="lazy" width="821" height="632"><span>Chat Cleaner — white theme</span></a>
+<a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/6.jpg" data-index="7"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/6.jpg" alt="Chat Cleaner — light blue theme and color picker" loading="lazy" width="821" height="632"><span>Chat Cleaner — light blue theme and color picker</span></a>
+<a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/7.jpg" data-index="8"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/7.jpg" alt="Chat Cleaner — dark blue theme" loading="lazy" width="821" height="632"><span>Chat Cleaner — dark blue theme</span></a>
+<a class="thumbnail" href="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/8.jpg" data-index="9"><img src="https://raw.githubusercontent.com/athor/ChatGPT-Web-Cleaner-Manager/main/img/8.jpg" alt="Chat Cleaner — dark gray theme" loading="lazy" width="821" height="632"><span>Chat Cleaner — dark gray theme</span></a>
 </div>
 </main>
 <dialog aria-label="Galerie de captures" id="lightbox">
@@ -74,8 +78,8 @@ dialog.addEventListener('close',()=>{
  if(trigger)trigger.focus();
 });
 function followHash(){
- const match=/^#image-([1-6])$/.exec(location.hash);
- if(match&&typeof dialog.showModal==='function')open(Number(match[1])-1);
+ const match=/^#image-([1-9]\d*)$/.exec(location.hash);
+ if(match&&Number(match[1])<=cards.length&&typeof dialog.showModal==='function')open(Number(match[1])-1);
  else if(dialog.open)dialog.close();
 }
 window.addEventListener('hashchange',followHash);

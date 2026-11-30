@@ -60,4 +60,16 @@ Click an image to open the gallery and browse full-size screenshots.
   <a href="https://athor.github.io/ChatGPT-Web-Cleaner-Manager/#image-6">
     <img width="300" alt="Chat Cleaner — chat selection" src="img/4.jpg" />
   </a>
+  <a href="https://athor.github.io/ChatGPT-Web-Cleaner-Manager/#image-7">
+    <img width="300" alt="Chat Cleaner — white theme" src="img/5.jpg" />
+  </a>
+  <a href="https://athor.github.io/ChatGPT-Web-Cleaner-Manager/#image-8">
+    <img width="300" alt="Chat Cleaner — light blue theme and color picker" src="img/6.jpg" />
+  </a>
+  <a href="https://athor.github.io/ChatGPT-Web-Cleaner-Manager/#image-9">
+    <img width="300" alt="Chat Cleaner — dark blue theme" src="img/7.jpg" />
+  </a>
+  <a href="https://athor.github.io/ChatGPT-Web-Cleaner-Manager/#image-10">
+    <img width="300" alt="Chat Cleaner — dark gray theme" src="img/8.jpg" />
+  </a>
 </p>
