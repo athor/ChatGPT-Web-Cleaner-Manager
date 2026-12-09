@@ -2,7 +2,7 @@
   'use strict';
   const id = 'chatgpt-cleaner-overlay';
   const existing = document.getElementById(id);
-  const url = browser.runtime.getURL('popup.html') + '?rev=1.20.10';
+  const url = browser.runtime.getURL('popup.html') + '?rev=1.20.13';
   if (existing?.src.startsWith(url + '#')) {
     existing.hidden = !existing.hidden;
     existing.style.setProperty('display', existing.hidden ? 'none' : 'block', 'important');

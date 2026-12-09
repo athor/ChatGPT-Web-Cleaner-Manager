@@ -322,7 +322,7 @@ void (ChatGPTCleanerPanel.cleaners.chats = (locale, workspace) => {
       }
       // La barre latérale ne fournit pas elle-même les dates.
       if (workspace.tab.scrollSidebar) {
-        let previousHeight, stable = 0;
+        let previousHeight, pendingCount = null, stable = 0, waits = 0;
         while (!stop) {
           if (remaining) {
             const {found} = await collectSidebar();
@@ -330,8 +330,25 @@ void (ChatGPTCleanerPanel.cleaners.chats = (locale, workspace) => {
             remaining.delete(currentChatId());
             if (!remaining.size || stop) break;
           }
-          const state = await workspace.tab.scrollSidebar();
-          if (!state) break;
+          const state = await workspace.tab.scrollSidebar(pendingCount);
+          if (!state || stop) break;
+          if (state.waiting) {
+            // ChatGPT can leave “Show more” visible at the end of the history.
+            if (++waits >= 20) break;
+            await wait(500);
+            continue;
+          }
+          waits = 0;
+          if (state.clickedAtCount !== undefined) {
+            pendingCount = state.clickedAtCount;
+            stable = 0;
+            await wait(250);
+            continue;
+          }
+          if (pendingCount !== null) {
+            pendingCount = null;
+            continue;
+          }
           stable = !state.moved && state.height === previousHeight ? stable + 1 : 0;
           if (stable >= 4) break;
           previousHeight = state.height;

@@ -1,6 +1,10 @@
-CHATGPT CLEANER MANAGER 1.11.0 — FIREFOX
+CHATGPT CLEANER MANAGER 1.20.13 — FIREFOX
 
-1. Open about:debugging#/runtime/this-firefox in Firefox 128 or newer.
+Install the published add-on for Firefox 140 or later:
+https://addons.mozilla.org/fr/firefox/addon/chatgpt-cleaner-manager/
+
+To test the source temporarily:
+1. Open about:debugging#/runtime/this-firefox in Firefox 140 or newer.
 2. Click Load Temporary Add-on and choose manifest.json from this folder.
 3. Open https://chatgpt.com and click ChatGPT Cleaner Manager in the toolbar.
 4. Choose the Conversations or Library tab directly in the Firefox toolbar popup.

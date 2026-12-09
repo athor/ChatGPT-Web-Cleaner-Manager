@@ -6,23 +6,22 @@ Firefox extension for managing chats, files, and images in [ChatGPT](https://cha
 
 - **Files / img Cleaner** — filter library files and images, bulk download at once all selected items in a ZIP archive, list or delete: move selected items to the trash
 - **Trash Cleaner** — restore or permanently delete selected files and images from the trash.
-- **Chat Cleaner** — analyze and delete selected sidebar chats, with automatic scrolling to load chats.
+- **Chat Cleaner** — analyze and delete selected sidebar chats, with automatic loading of older chats.
 - Date filters for chats and files before a date, on a specific day, or within a date range, with name search and sortable results.
 - Export lists to HTML using the selected sort order.
 - Interface available in 12 languages, with multiple color themes.
 
 ## Installation
 
-Current version **1.20.10**, for Firefox 128 or later.
+[Install ChatGPT Cleaner Manager from Mozilla Add-ons](https://addons.mozilla.org/fr/firefox/addon/chatgpt-cleaner-manager/).
 
-Till the addon gets approved by mozilla you can test it  with a temp install
-To install temporarily from source, download and extract this repository, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `manifest.json`.
+Version **1.20.13** requires Firefox 140 or later.
 
-The temporary installation lasts until Firefox restarts. Permanent installation requires a Mozilla-signed package to come
+To test the source locally, download and extract this repository, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `manifest.json`. This temporary installation lasts until Firefox restarts.
 
 ## Usage
 
-Sign in to ChatGPT, then click the extension icon in the Firefox toolbar. Choose a tab and the desired dates, then click **Analyze**. In Chat Cleaner, let the chat list scroll automatically. Review the results and select the items you want to process before confirming the action.
+Sign in to ChatGPT, then click the extension icon in the Firefox toolbar. Choose a tab and the desired dates, then click **Analyze**. Chat Cleaner loads older chats automatically as needed. Review the results and select the items you want to process before confirming the action.
 
 Deleting chats and permanently deleting items from the trash are irreversible. The extension uses internal ChatGPT interfaces, which may change and require an extension update.
 
