@@ -17,7 +17,9 @@ Firefox extension for managing chats, files, and images in [ChatGPT](https://cha
 
 Version **1.20.13** requires Firefox 140 or later.
 
-To test the source locally, download and extract this repository, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `manifest.json`. This temporary installation lasts until Firefox restarts.
+You can also test the source locally with a temporary one session install, 
+download and extract this repository, open `about:debugging#/runtime/this-firefox` in your browser , click **Load Temporary Add-on**, and select `manifest.json`. 
+This temporary installation lasts until Firefox restarts.
 
 ## Usage
 
